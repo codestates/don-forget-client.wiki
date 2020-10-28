@@ -1,7 +1,7 @@
 * [홈](https://github.com/codestates/don-forget-client/wiki)
 
 * 기획
-  - [아이디어 기획서]
+  - [아이디어 기획서](https://github.com/codestates/don-forget-client/wiki/아이디어-기획서)
   - [웹 화면 기획서]
   - [앱 화면 기획서]
   - [DB 설계](https://github.com/codestates/don-forget-client/wiki/DB설계)

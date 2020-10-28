@@ -13,7 +13,7 @@
 ### 1. 경조사 리스트 가져오기
 + **URI**
 ```
-POST /schedule/:id
+GET /schedule/:id
 ```
 
 + **시나리오**
@@ -53,7 +53,7 @@ POST /schedule/:id
 ### 2. 경조사 삭제하기
 + **URI**
 ```
-POST /schedule/:id?{event_id}
+DELETE /schedule/:id?{event_id}
 ```
 
 + **시나리오**
@@ -68,4 +68,48 @@ POST /schedule/:id?{event_id}
 ```
 200:OK
 { "message" : "successfully deleted" }
+```
+----
+<br>
+
+### 3. 경조사 수정하기
++ **URI**
+```
+PUT /schedule/:id?{event_id}
+```
+
++ **시나리오**
+  + 해당 유저의 수정을 원하는 경조사 정보 수정
+
++ **Request**
+```
+{ id, event_id, date, type, event_target, gift, giveandtake }
+```
+
++ **Response**
+```
+200:OK
+{ "message" : "successfully updated" }
+```
+----
+<br>
+
+### 4. 경조사 추가하기
++ **URI**
+```
+PUT /schedule/:id
+```
+
++ **시나리오**
+  + 해당 유저의 경조사 추가
+
++ **Request**
+```
+{ id, date, type, event_target, gift, giveandtake }
+```
+
++ **Response**
+```
+200:OK
+{ "message" : "successfully added" }
 ```

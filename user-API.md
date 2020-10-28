@@ -59,10 +59,32 @@ POST /user/signin/
 ```
 200:OK
 { 
-  "id" : "user_id"
+  "id" : "user_id",
   "email" : "user_email"
 }
 
 401:Unauthorized
 { "message" : "Invalid user" }
+```
+----
+<br>
+
+### 3. 로그아웃
++ **URI**
+```
+POST /user/signout/
+```
+
++ **시나리오**
+  + 세션만료, 로그인
+
++ **Request**
+```
+{ Authorization }
+```
+
++ **Response**
+```
+200:OK
+{ "message" : "successfully signed out" }
 ```

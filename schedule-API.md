@@ -1,4 +1,4 @@
-## UR1
+## URI
 ||Method|URI|Feat|
 |----|----|----|----|
 |1|GET|/schedule/:id|경조사 리스트 가져오기|

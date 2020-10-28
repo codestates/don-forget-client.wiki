@@ -13,10 +13,10 @@
   - [Git flow & CI/CD]
 
 * API 문서
-  - [user]
-  - [schedule]
-  - [gift]
-  - [search]
+  - [user API](https://github.com/codestates/don-forget-client/wiki/user-API)
+  - [schedule API]
+  - [gift API]
+  - [search API]
 
 * 회의록 
   - [2주차]

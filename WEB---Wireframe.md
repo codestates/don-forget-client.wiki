@@ -11,7 +11,16 @@
 <img src="https://user-images.githubusercontent.com/66960200/97408059-ed9ba780-193e-11eb-9a2a-69a1e979809c.png" alt="signup" width="50%"/>
 
 ## Calendar
-+ 캘린더 구현, 캘린더에 경조사 추가, 다음달 예상 지출 알림
-<img src="https://user-images.githubusercontent.com/66960200/97408162-13c14780-193f-11eb-8c5e-102819366e27.png" alt="schedule" width="50%"/>
++ 캘린더 구현, 다음달 예상 지출 알림
++ 날짜 선택하여 경조사 추가, 경조사 종류별로 캘린더에 나타나는 색상 다름
+
+<img src="https://user-images.githubusercontent.com/66960200/97409213-9565a500-1940-11eb-880e-2fb7f2350f6d.png" alt="schedule" width="50%"/><img src="https://user-images.githubusercontent.com/66960200/97408998-46b80b00-1940-11eb-8116-e2613c46dab7.png" alt="schedule_selected" width="50%"/>
+
+## Schedule
++ 모든 경조사 리스트 볼 수 있음
++ 경조사 검색(사람 이름, 경조사 종류)
++ 경조사 추가시, 모달창 구현
+
+<img src="https://user-images.githubusercontent.com/66960200/97409265-a9110b80-1940-11eb-9413-3987a2ecd63b.png" alt="schedule" width="50%"/><img src="https://user-images.githubusercontent.com/66960200/97409389-dd84c780-1940-11eb-8dfc-8083ad6c1344.png" alt="schedule" width="50%"/>
 
 

@@ -20,6 +20,6 @@
   - [search API](https://github.com/codestates/don-forget-client/wiki/search-API)
 
 * 회의록 
-  - [2주차]
+  - [Week 2 프로젝트 회의록](https://github.com/codestates/don-forget-client/wiki/Week-2-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [3주차]
   - [4주차]

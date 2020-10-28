@@ -189,7 +189,7 @@ POST /user/findpassword/stepone
 ----
 <br>
 
-### 7. 로그인 전, 비밀번호 재설정
+### 8. 로그인 전, 비밀번호 재설정
 + **URI**
 ```
 POST /user/findpassword/resetpassword

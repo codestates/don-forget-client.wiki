@@ -21,5 +21,5 @@
 
 * 회의록 
   - [Week 2 프로젝트 회의록](https://github.com/codestates/don-forget-client/wiki/Week-2)
-  - [3주차]
+  - [Week 3 프로젝트 회의록](https://github.com/codestates/don-forget-client/wiki/Week-3)
   - [4주차]

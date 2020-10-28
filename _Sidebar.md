@@ -16,7 +16,7 @@
   - [user API](https://github.com/codestates/don-forget-client/wiki/user-API)
   - [schedule API](https://github.com/codestates/don-forget-client/wiki/schedule-API)
   - [gift API](https://github.com/codestates/don-forget-client/wiki/schedule-API)
-  - [search API]
+  - [search API](https://github.com/codestates/don-forget-client/wiki/search-API)
 
 * 회의록 
   - [2주차]

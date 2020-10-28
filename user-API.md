@@ -9,3 +9,58 @@
 |6|POST|/user/changename/:id|로그인 후, 이름 변경|
 |7|POST|/user/findpassword/stepone|로그인 전, 비밀번호 재설정 시, 비밀번호 찾기 질문 가져오기|
 |8|POST|/user/findpassword/resetpassword|로그인 전, 비밀번호 재설정|
+
+----
+<br>
+
+### 1. 회원가입
++ **URI**
+```
+POST /user/signup/
+```
+
++ **시나리오**
+  + DB에 이메일 중복 있는지 확인
+  + 이름∙이메일∙비밀번호∙비밀번호찾기질문∙비밀번호찾기답 DB에 저장
+
++ **Request**
+```
+{ name, email, password, type, password_answer }
+```
+
++ **Response**
+```
+201:Created
+{ "message" : "completely signed up" }
+```
+```
+409:Conflict
+{ "message" : "Already existed user" }
+```
+
+<br>
+
+### 2. 로그인
++ **URI**
+```
+POST /user/signup/
+```
+
++ **시나리오**
+  + DB에 이메일 중복 있는지 확인
+  + 이름∙이메일∙비밀번호∙비밀번호찾기질문∙비밀번호찾기답 DB에 저장
+
++ **Request**
+```
+{ name, email, password, type, password_answer }
+```
+
++ **Response**
+```
+201:Created
+{ "message" : "completely signed up" }
+```
+```
+409:Conflict
+{ "message" : "Already existed user" }
+```

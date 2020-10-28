@@ -13,7 +13,7 @@
   - [Git & Service Flow](https://github.com/codestates/don-forget-client/wiki/Git-&-Service-FLOW)
 
 * API 문서
-  - [Flow chart](https://github.com/codestates/don-forget-client/wiki/Server-side-Flow-Chart)
+  - [API Flow Chart](https://github.com/codestates/don-forget-client/wiki/Server-side-Flow-Chart)
   - [user API](https://github.com/codestates/don-forget-client/wiki/user-API)
   - [schedule API](https://github.com/codestates/don-forget-client/wiki/schedule-API)
   - [gift API](https://github.com/codestates/don-forget-client/wiki/schedule-API)

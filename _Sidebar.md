@@ -14,7 +14,7 @@
 
 * API 문서
   - [user API](https://github.com/codestates/don-forget-client/wiki/user-API)
-  - [schedule API]
+  - [schedule API](https://github.com/codestates/don-forget-client/wiki/schedule-API)
   - [gift API]
   - [search API]
 

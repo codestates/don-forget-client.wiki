@@ -10,7 +10,7 @@
 * 규칙
   - [Team Rule](https://github.com/codestates/don-forget-client/wiki/Team-Rules)
   - [개발 도구와 환경](https://github.com/codestates/don-forget-client/wiki/개발도구와-환경)
-  - [Git flow & CI/CD]
+  - [Git flow & Service Flow]
 
 * API 문서
   - [user API](https://github.com/codestates/don-forget-client/wiki/user-API)

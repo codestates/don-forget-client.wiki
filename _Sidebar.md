@@ -1,4 +1,24 @@
 * [홈](https://github.com/codestates/don-forget-client/wiki)
 
-* 팀
+* 기획
+  - [아이디어 기획서]
+  - [웹 화면 기획서]
+  - [앱 화면 기획서]
+  - [DB 설계]
+  - [flowChart]
+
+* 규칙
   - [Team Rule](https://github.com/codestates/don-forget-client/wiki/Team-Rules)
+  - [개발 도구와 환경]
+  - [Git flow & CI/CD]
+
+* API 문서
+  - [user]
+  - [schedule]
+  - [gift]
+  - [search]
+
+* 회의록 
+  - [2주차]
+  - [3주차]
+  - [4주차]

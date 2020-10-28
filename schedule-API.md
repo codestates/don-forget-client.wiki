@@ -97,7 +97,7 @@ PUT /schedule/:id?{event_id}
 ### 4. 경조사 추가하기
 + **URI**
 ```
-PUT /schedule/:id
+POST /schedule/:id
 ```
 
 + **시나리오**
@@ -112,4 +112,63 @@ PUT /schedule/:id
 ```
 200:OK
 { "message" : "successfully added" }
+```
+----
+<br>
+
+### 5. 경조사 지출 통계
++ **URI**
+```
+GET /schedule/statistics/:id
+```
+
++ **시나리오**
+  + 현재 시점 연도를 기준으로 1년 단위로 통계
+  + 지출한 Gift를 선물/현금으로 나누어 제공
+
++ **Request**
+```
+{ id }
+```
+
++ **Response**
+```
+200:OK
+{
+    "10": {
+        "money": 100000,
+        "gift": 1
+    },
+    "11": {
+        "money": 400000,
+        "gift": 3
+    }
+}
+```
+----
+<br>
+
+### 6. 다음달 경조사 지출 알림
++ **URI**
+```
+GET /schedule/expectNextCost/:id
+```
+
++ **시나리오**
+  + 현재 시점 달을 기준으로 다음달의 지출 예정 내역 알림
+  + 선물/현금으로 나누어 제공
+
++ **Request**
+```
+{ id }
+```
+
++ **Response**
+```
+200:OK
+[
+    7,
+    400000,
+    3
+]
 ```

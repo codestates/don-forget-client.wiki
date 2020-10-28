@@ -4,7 +4,7 @@
   - [아이디어 기획서]
   - [웹 화면 기획서]
   - [앱 화면 기획서]
-  - [DB 설계]
+  - [DB 설계](https://github.com/codestates/don-forget-client/wiki/DB설계)
   - [flowChart]
 
 * 규칙

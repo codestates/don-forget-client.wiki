@@ -1,4 +1,4 @@
-## UR1
+## URI
 ||Method|URI|Feat|
 |----|----|----|----|
 |1|POST|/user/signup/|회원가입|

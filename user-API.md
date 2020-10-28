@@ -22,6 +22,7 @@ POST /user/signup/
 + **시나리오**
   + DB에 이메일 중복 있는지 확인
   + 이름∙이메일∙비밀번호∙비밀번호찾기질문∙비밀번호찾기답 DB에 저장
+  + 비밀번호는 암호화하여 저장
 
 + **Request**
 ```
@@ -32,35 +33,36 @@ POST /user/signup/
 ```
 201:Created
 { "message" : "completely signed up" }
-```
-```
+
 409:Conflict
 { "message" : "Already existed user" }
 ```
-
+----
 <br>
 
 ### 2. 로그인
 + **URI**
 ```
-POST /user/signup/
+POST /user/signin/
 ```
 
 + **시나리오**
-  + DB에 이메일 중복 있는지 확인
-  + 이름∙이메일∙비밀번호∙비밀번호찾기질문∙비밀번호찾기답 DB에 저장
+  + 소셜로그인인지 아닌지 확인
+  + 이메일과 암호화된 비밀번호로 유저 확인하여 로그인
 
 + **Request**
 ```
-{ name, email, password, type, password_answer }
+{ email, password }
 ```
 
 + **Response**
 ```
-201:Created
-{ "message" : "completely signed up" }
-```
-```
-409:Conflict
-{ "message" : "Already existed user" }
+200:OK
+{ 
+  "id" : "user_id"
+  "email" : "user_email"
+}
+
+401:Unauthorized
+{ "message" : "Invalid user" }
 ```

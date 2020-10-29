@@ -1,3 +1,5 @@
+![97524048-111a2d00-19e7-11eb-9fee-3bedfdd5204d](https://user-images.githubusercontent.com/60878616/97526404-6147be00-19ec-11eb-93a2-8601f97fa338.png)
+
 * [홈](https://github.com/codestates/don-forget-client/wiki)
 
 * 기획

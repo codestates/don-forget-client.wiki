@@ -2,14 +2,12 @@
 <br />  
                                                                                                 
 ## Client-Side flow chart
-
-<br />
+<br />  
 
 ### SIGN UP, LOGIN, FIND PW
 <hr />
 
-![image](https://user-images.githubusercontent.com/45649186/97527916-cea91e00-19ef-11eb-9277-45ab0641f17c.png)
-
+![image](https://user-images.githubusercontent.com/45649186/97528983-509a4680-19f2-11eb-9ff5-de062a1cdbe4.png)
 <br />
 
 

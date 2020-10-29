@@ -1,0 +1,26 @@
+   
+<br />  
+                                                                                                
+## Client-Side flow chart
+
+
+* #### SIGN UP, LOGIN, FIND PW
+![image](https://user-images.githubusercontent.com/45649186/97527916-cea91e00-19ef-11eb-9277-45ab0641f17c.png)
+
+<br />
+
+
+* ### Calendar
+![image](https://user-images.githubusercontent.com/45649186/97528686-a9b5aa80-19f1-11eb-8ddf-50407ce1ec67.png)
+
+* ### Schedule
+![image](https://user-images.githubusercontent.com/45649186/97528459-25fbbe00-19f1-11eb-880f-d5c491cc5d3c.png)
+
+* ### Gift
+![image](https://user-images.githubusercontent.com/45649186/97528181-6f97d900-19f0-11eb-89d0-d16ead465444.png)
+
+* ### Mypage
+![image](https://user-images.githubusercontent.com/45649186/97528357-e339e600-19f0-11eb-9c3f-133de2db98a0.png)
+![image](https://user-images.githubusercontent.com/45649186/97528401-06649580-19f1-11eb-9987-99532a4e8656.png)
+
+

@@ -4,7 +4,7 @@
 ## Client-Side flow chart
 <br />  
 
-### SIGN UP, LOGIN, FIND PW
+### LOGIN
 <hr />
 
 ![image](https://user-images.githubusercontent.com/45649186/97528983-509a4680-19f2-11eb-9ff5-de062a1cdbe4.png)
@@ -14,7 +14,7 @@
 ### Calendar
 <hr />
 
-![image](https://user-images.githubusercontent.com/45649186/97528686-a9b5aa80-19f1-11eb-8ddf-50407ce1ec67.png)
+![image](https://user-images.githubusercontent.com/45649186/97529196-ba1a5500-19f2-11eb-9a99-e93f1eb6e56e.png)
 
 
 ### Schedule

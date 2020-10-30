@@ -6,7 +6,7 @@
 ## About 돈't forget 
 > 돈't forget은 **경조사를 기록하여 쉽고 간편하게 관리할 수 있도록 도와주는 서비스**입니다!
 
-👉 &nbsp; [https://www.don-forget.com](https://www.don-forget.com "(target | _blank)")
+👉 &nbsp; [https://www.don-forget.com](https://www.don-forget.com)
 
 <br />
 

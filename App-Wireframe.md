@@ -14,7 +14,7 @@
 + 캘린더 구현, 다음달 예상 지출 알림
 + 경조사 종류별로 캘린더에 나타나는 색상 다름
 
-<img src="https://user-images.githubusercontent.com/45649186/97413289-f2b02500-1945-11eb-9b42-4382ff934f83.png" alt="calendar" width="17%"/><img src="https://user-images.githubusercontent.com/45649186/97414193-0a3bdd80-1947-11eb-9a8b-ed7a08c115aa.png" alt="calendar_selected" width="22%"/>
+<img src="https://user-images.githubusercontent.com/45649186/97413289-f2b02500-1945-11eb-9b42-4382ff934f83.png" alt="calendar" width="22%"/><img src="https://user-images.githubusercontent.com/45649186/97414193-0a3bdd80-1947-11eb-9a8b-ed7a08c115aa.png" alt="calendar_selected" width="22%"/>
 
 ## Schedule
 + 모든 경조사 리스트 볼 수 있음

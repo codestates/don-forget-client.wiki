@@ -1,6 +1,5 @@
-<img src="https://user-images.githubusercontent.com/66960200/97649764-82b3b300-1a9b-11eb-9e31-495e37d97ee3.png" alt="Logo" width="40%" margin-left="0px"/>
+<img src="https://user-images.githubusercontent.com/60878616/97661729-80138680-1ab8-11eb-81eb-ec16756e04ab.png" alt="Logo" width="45%"/>
 
-<br />
 <br />
 
 ## About 돈't forget 

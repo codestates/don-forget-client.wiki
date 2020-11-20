@@ -18,7 +18,7 @@ API 문서
   - [API Flow Chart](https://github.com/codestates/don-forget-client/wiki/Server-side-Flow-Chart)
   - [user API](https://github.com/codestates/don-forget-client/wiki/user-API)
   - [schedule API](https://github.com/codestates/don-forget-client/wiki/schedule-API)
-  - [gift API](https://github.com/codestates/don-forget-client/wiki/schedule-API)
+  - [gift API](https://github.com/codestates/don-forget-client/wiki/gift-API)
   - [search API](https://github.com/codestates/don-forget-client/wiki/search-API)
 
 회의록 
